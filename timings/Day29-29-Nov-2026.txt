@@ -1,0 +1,4 @@
+4 hours - learnt, understood and explored gcp today.
+6 hours - revised kubernetes.
+10 minutes - type and understood configuration file.
+20 minutes - made one introduction video according to the introduction content in notes.
